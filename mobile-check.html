@@ -10,6 +10,17 @@
 </style>
 </head>
 <body>
-<iframe id="phone" src="https://a01052390324-lab.github.io/sangokxi-plus/?v=mobilecheck2" width="390" height="844" title="산곡역 자이 모바일 미리보기"></iframe>
+<iframe id="phone" src="https://a01052390324-lab.github.io/sangokxi-plus/?v=mobilecheck3" width="390" height="844" title="산곡역 자이 모바일 미리보기"></iframe>
+<script>
+  // 실제 휴대폰처럼 스크롤바 폭을 빼지 않고 레이아웃 폭이 390px이 되도록 스크롤바를 숨긴다.
+  document.getElementById('phone').addEventListener('load', function () {
+    try {
+      var d = this.contentDocument;
+      var s = d.createElement('style');
+      s.textContent = 'html{scrollbar-width:none;-ms-overflow-style:none}html::-webkit-scrollbar{width:0;height:0;display:none}';
+      d.head.appendChild(s);
+    } catch (e) {}
+  });
+</script>
 </body>
 </html>
