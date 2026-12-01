@@ -1208,6 +1208,165 @@ p,li{line-height:1.8}
   .quick-bar .qb-tel small{font-size:11.5px}
 }
 
+/* ==========================================================================
+   2026-12-01 v3 — 네 가지만 보세요(POINT) · B1F 커뮤니티 · FAQ · 갤러리 확대
+   ========================================================================== */
+
+/* ---------- 핵심 4대 포인트 ---------- */
+.sec-points{position:relative;padding:84px 0 92px;background:var(--white)}
+.pts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:52px;border-top:2px solid var(--navy)}
+.pts > li{position:relative;padding:36px 32px 6px;border-left:1px solid var(--line)}
+.pts > li:first-child{border-left:0;padding-left:0}
+.pts > li:last-child{padding-right:0}
+.pts > li::before{content:"";position:absolute;left:-1px;top:-2px;width:58px;height:2px;background:var(--gold)}
+.pts > li:first-child::before{left:0}
+.pts .no{
+  display:inline-block;margin-bottom:16px;
+  font-family:var(--serif);font-size:13.5px;font-weight:700;letter-spacing:.22em;color:var(--gold-2);
+}
+.pts h3{font-size:20px;line-height:1.55;font-weight:700;color:var(--navy);letter-spacing:-.025em;word-break:keep-all}
+.pts p{margin-top:13px;font-size:16px;line-height:1.82;color:#414E5B;word-break:keep-all}
+.pts .sub{margin-top:14px;font-size:14px;color:#5B6773}
+.points-note{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);font-size:14.5px;line-height:1.8;color:#4E5A66}
+
+/* ---------- 시공사별 세대수 배지 ---------- */
+.builder .cnt{
+  display:inline-block;margin-top:9px;padding:4px 11px;border:1px solid var(--line-2);border-radius:2px;
+  background:#fff;font-size:13.5px;font-weight:700;color:var(--navy);letter-spacing:-.01em;
+}
+
+/* ---------- B1F 스페셜 커뮤니티 ---------- */
+.cm-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-bottom:34px;
+  background:rgba(198,162,104,.34);border:1px solid rgba(198,162,104,.38);
+}
+.cm-stats > div{padding:24px 20px;background:rgba(8,26,46,.72);text-align:center}
+.cm-stats b{display:block;font-family:var(--serif);font-size:30px;font-weight:700;line-height:1.15;color:#fff;letter-spacing:.01em}
+.cm-stats b em{font-style:normal;font-size:15px;color:var(--gold);margin-left:3px;font-family:var(--sans);font-weight:600}
+.cm-stats span{display:block;margin-top:8px;font-size:14.5px;line-height:1.6;color:rgba(238,244,250,.92)}
+.cm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:0}
+.cm-grid figure{position:relative;margin:0;overflow:hidden;border-radius:3px;background:#0A2136}
+.cm-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .7s var(--ease)}
+.cm-grid figure:hover img{transform:scale(1.05)}
+.cm-grid figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:48px 17px 15px;color:#fff;
+  background:linear-gradient(180deg,rgba(6,20,36,0) 0%,rgba(6,20,36,.86) 78%);
+}
+.cm-grid figcaption b{display:block;font-size:17.5px;font-weight:700;letter-spacing:-.02em}
+.cm-grid figcaption span{display:block;margin-top:3px;font-size:13.5px;line-height:1.55;color:rgba(240,246,252,.88)}
+.cm-note{margin-top:26px;font-size:14.5px;line-height:1.85;color:rgba(232,240,248,.9)}
+.cm-note p + p{margin-top:6px}
+
+/* ---------- 자주 묻는 질문 ---------- */
+.faq{max-width:960px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line);background:transparent}
+.faq details:first-of-type{border-top:1px solid var(--line-2)}
+.faq summary{
+  display:flex;align-items:flex-start;gap:16px;padding:23px 8px;cursor:pointer;list-style:none;
+  transition:background .25s var(--ease);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:rgba(198,162,104,.06)}
+.faq summary::after{content:'';flex:0 0 auto;width:11px;height:11px;margin-top:11px;margin-left:2px;
+  border-right:2px solid var(--gold-2);border-bottom:2px solid var(--gold-2);
+  transform:rotate(45deg);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq .q{
+  flex:0 0 auto;font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.1em;
+  color:var(--gold-2);line-height:1.9;
+}
+.faq .qt{flex:1;font-size:18px;font-weight:600;line-height:1.65;color:var(--navy);letter-spacing:-.02em;word-break:keep-all}
+.faq .a{padding:2px 38px 26px 44px;font-size:16.5px;line-height:1.9;color:#3B4854;word-break:keep-all}
+.faq .a b{color:var(--navy);font-weight:700}
+.faq .a a{color:var(--crimson);font-weight:700;border-bottom:1px solid rgba(163,23,60,.35)}
+
+/* ---------- 갤러리 확대(라이트박스) ---------- */
+.mh-lead .mh-zoom,.mh-grid .mh-zoom{display:block;position:relative;cursor:zoom-in;line-height:0}
+.mh-zoom .zoom-ic{
+  position:absolute;top:14px;right:14px;z-index:3;width:38px;height:38px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(7,26,46,.55);border:1px solid rgba(255,255,255,.42);color:#fff;
+  font-size:19px;line-height:1;font-weight:400;opacity:.9;
+  transition:background .25s,opacity .25s,transform .25s;
+}
+.mh-zoom:hover .zoom-ic{background:var(--gold);color:#22180A;border-color:var(--gold);transform:scale(1.06);opacity:1}
+.lb{
+  position:fixed;inset:0;z-index:1100;display:flex;align-items:center;justify-content:center;
+  padding:24px 20px 76px;background:rgba(4,14,26,.95);
+  opacity:0;visibility:hidden;transition:opacity .28s var(--ease),visibility .28s var(--ease);
+}
+.lb.open{opacity:1;visibility:visible}
+.lb img{max-width:min(1280px,94vw);max-height:78vh;width:auto;height:auto;object-fit:contain;box-shadow:0 40px 90px -30px rgba(0,0,0,.9)}
+.lb-cap{position:absolute;left:0;right:0;bottom:24px;text-align:center;color:#fff;font-size:16px;font-weight:600;letter-spacing:-.01em;padding:0 20px}
+.lb-cap small{display:block;margin-top:5px;font-size:13.5px;font-weight:400;color:rgba(255,255,255,.62)}
+.lb-btn{
+  position:absolute;width:52px;height:52px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:#fff;
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.3);
+  transition:background .25s,color .25s;
+}
+.lb-btn:hover{background:var(--gold);color:#22180A;border-color:var(--gold)}
+.lb-btn svg{width:22px;height:22px}
+.lb-close{top:20px;right:20px}
+.lb-prev{left:22px;top:50%;transform:translateY(-50%)}
+.lb-next{right:22px;top:50%;transform:translateY(-50%)}
+body.lb-open{overflow:hidden}
+
+/* ---------- 방문예약 섹션: 명함 버튼 ---------- */
+.ct-cards{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.ct-card{margin-top:0}
+.ct-card--card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.3);color:#fff}
+.ct-card--card:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.6);color:#fff}
+
+/* ---------- 반응형 (v3) ---------- */
+@media (max-width:1180px){
+  .pts > li{padding:30px 22px 6px}
+  .pts h3{font-size:18px}
+  .pts p{font-size:15.5px}
+  .cm-grid{grid-template-columns:repeat(4,1fr);gap:10px}
+}
+@media (max-width:1024px){
+  .sec-points{padding:70px 0 76px}
+  .pts{grid-template-columns:repeat(2,1fr);margin-top:40px}
+  .pts > li{padding:28px 24px 22px;border-top:1px solid var(--line)}
+  .pts > li:nth-child(odd){border-left:0;padding-left:0}
+  .pts > li:nth-child(-n+2){border-top:0;padding-top:30px}
+  .pts > li::before{display:none}
+  .cm-grid{grid-template-columns:repeat(2,1fr)}
+  .cm-stats b{font-size:26px}
+}
+@media (max-width:760px){
+  .sec-points{padding:58px 0 62px}
+  .pts{grid-template-columns:1fr;margin-top:32px;border-top-width:1px}
+  .pts > li{padding:24px 0 22px;border-left:0;border-top:1px solid var(--line)}
+  .pts > li:first-child{border-top:0;padding-top:26px}
+  .pts > li:last-child{padding-bottom:0}
+  .pts h3{font-size:18.5px}
+  .pts p{font-size:15.5px}
+  .points-note{font-size:14px;margin-top:26px;padding-top:18px}
+  .cm-stats{grid-template-columns:1fr;margin-bottom:22px}
+  .cm-stats > div{display:flex;align-items:baseline;justify-content:space-between;gap:14px;text-align:left;padding:16px 18px}
+  .cm-stats b{font-size:24px}
+  .cm-stats span{margin-top:0;font-size:14px}
+  .cm-grid{gap:9px}
+  .cm-grid figcaption{padding:38px 12px 11px}
+  .cm-grid figcaption b{font-size:15px}
+  .cm-grid figcaption span{display:none}
+  .cm-note{font-size:13.5px;line-height:1.85;margin-top:20px}
+  .faq summary{gap:11px;padding:19px 2px}
+  .faq .q{font-size:15px}
+  .faq .qt{font-size:16.5px;line-height:1.62}
+  .faq .a{padding:0 10px 22px 26px;font-size:15.5px;line-height:1.85}
+  .lb{padding:16px 12px 90px}
+  .lb img{max-height:70vh}
+  .lb-btn{width:44px;height:44px}
+  .lb-close{top:12px;right:12px}
+  .lb-prev{left:8px}
+  .lb-next{right:8px}
+  .lb-cap{font-size:14.5px;bottom:34px}
+  .mh-zoom .zoom-ic{width:32px;height:32px;font-size:16px;top:9px;right:9px}
+}
+
 </style>
 </head>
 <body>
@@ -1223,6 +1382,7 @@ p,li{line-height:1.8}
       <a href="#overview">사업개요</a>
       <a href="#benefit">특별혜택</a>
       <a href="#location">입지안내</a>
+      <a href="#community">커뮤니티</a>
       <a href="#unit">타입안내</a>
       <a href="#gallery">모델하우스</a>
       <a href="#contact">방문예약</a>
@@ -1238,12 +1398,15 @@ p,li{line-height:1.8}
 
 <div class="drawer" id="drawer">
   <ul>
-    <li><a href="#overview">사업개요 <span>01</span></a></li>
-    <li><a href="#benefit">특별혜택 <span>02</span></a></li>
-    <li><a href="#location">입지안내 <span>03</span></a></li>
-    <li><a href="#unit">타입안내 <span>04</span></a></li>
-    <li><a href="#gallery">모델하우스 <span>05</span></a></li>
-    <li><a href="#contact">방문예약 <span>06</span></a></li>
+    <li><a href="#points">핵심포인트 <span>01</span></a></li>
+    <li><a href="#overview">사업개요 <span>02</span></a></li>
+    <li><a href="#benefit">특별혜택 <span>03</span></a></li>
+    <li><a href="#location">입지안내 <span>04</span></a></li>
+    <li><a href="#community">커뮤니티 <span>05</span></a></li>
+    <li><a href="#unit">타입안내 <span>06</span></a></li>
+    <li><a href="#gallery">모델하우스 <span>07</span></a></li>
+    <li><a href="#faq">자주 묻는 질문 <span>08</span></a></li>
+    <li><a href="#contact">방문예약 <span>09</span></a></li>
   </ul>
   <a class="drawer-visit" href="https://naver.me/FuNuXZkk">방문예약 신청 (네이버 폼)</a>
   <a class="drawer-tel" href="tel:1533-9939">
@@ -1299,6 +1462,43 @@ p,li{line-height:1.8}
       <li><span class="k">Scale</span><span class="v num"><em>20</em>개동 · 최고 <em>33</em>층</span></li>
       <li><span class="k">Move-in</span><span class="v num"><em>2029</em>년 12월 예정</span></li>
     </ul>
+  </div>
+</section>
+
+<!-- ============================== POINT (4) ============================== -->
+<section class="sec-points" id="points" aria-labelledby="ptTitle">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Key Points</p>
+      <h2 class="sec-title" id="ptTitle">산곡역 자이 힐스테이트 하늘채,<br><em>네 가지만</em> 보세요</h2>
+      <p class="sec-desc">상담 전에 꼭 확인하시는 핵심 포인트를 한눈에 정리했습니다.</p>
+      <div class="rule"></div>
+    </div>
+
+    <ul class="pts rv">
+      <li>
+        <span class="no">POINT 01</span>
+        <h3>7호선 산곡역<br>5·6번 출구 바로 앞</h3>
+        <p>부평구청역 2분, 가산디지털단지역 29분(예상). 환승 부담 없는 초역세권 입지입니다.</p>
+      </li>
+      <li>
+        <span class="no">POINT 02</span>
+        <h3>총 2,706세대<br>세 브랜드 대단지</h3>
+        <p>GS건설·현대건설·코오롱글로벌이 함께 세우는 부평의 랜드마크. 일반분양 1,289세대입니다.</p>
+      </li>
+      <li>
+        <span class="no">POINT 03</span>
+        <h3>약 1,200만 원 상당<br>무상옵션 6종</h3>
+        <p>시스템에어컨·인덕션·식기세척기·중문 등 계약고객에게 추가 무상 제공합니다.</p>
+      </li>
+      <li>
+        <span class="no">POINT 04</span>
+        <h3>선착순 동·호<br>현장 상담</h3>
+        <p>잔여 세대와 동·호 지정 여부를 현장에서 바로 확인. 방문 상담 시 사은품을 드립니다.</p>
+      </li>
+    </ul>
+
+    <p class="points-note rv">※ 표시 금액·세대수·소요시간은 입주자모집공고 및 공식 분양 자료 기준이며, 실제와 다를 수 있습니다. 분양가와 잔여 세대는 상담 시 정확하게 안내드립니다.</p>
   </div>
 </section>
 
@@ -1372,15 +1572,15 @@ p,li{line-height:1.8}
       <div class="builder-row">
         <div class="builder">
           <img loading="lazy" decoding="async" src="images/builder-gs.png" alt="자이(Xi) 로고">
-          <b>GS건설</b><small>자이 · Xi</small>
+          <b>GS건설</b><small>자이 · Xi</small><span class="cnt num">1,115세대</span>
         </div>
         <div class="builder">
           <img loading="lazy" decoding="async" src="images/builder-hillstate.png" alt="힐스테이트 로고">
-          <b>현대건설</b><small>힐스테이트 · HILLSTATE</small>
+          <b>현대건설</b><small>힐스테이트 · HILLSTATE</small><span class="cnt num">884세대</span>
         </div>
         <div class="builder">
           <img loading="lazy" decoding="async" src="images/builder-haneulchae.png" alt="하늘채 로고">
-          <b>코오롱글로벌</b><small>하늘채 · HANULCHE</small>
+          <b>코오롱글로벌</b><small>하늘채 · HANULCHE</small><span class="cnt num">707세대</span>
         </div>
       </div>
     </div>
@@ -1394,7 +1594,7 @@ p,li{line-height:1.8}
       <div class="rv">
         <p class="eyebrow">Life-Up Benefit</p>
         <h2 class="sec-title" id="bnTitle">계약고객에게 드리는<br><em>추가 무상제공품목 6종</em></h2>
-        <p class="sec-desc">입주와 동시에 완성되는 프리미엄 인테리어. 산곡역 자이 힐스테이트 하늘채 계약고객께는 아래 6가지 품목을 추가로 무상 제공합니다.</p>
+        <p class="sec-desc">입주와 동시에 완성되는 프리미엄 인테리어. 산곡역 자이 힐스테이트 하늘채 계약고객께는 아래 6가지 품목을 추가로 무상 제공합니다. <b style="color:#fff">약 1,200만 원 상당</b>의 구성입니다.</p>
         <div class="chip-set">
           <span>천장형 시스템에어컨</span>
           <span>3구 인덕션</span>
@@ -1607,11 +1807,45 @@ p,li{line-height:1.8}
         </div>
         <div class="fcard">
           <p class="k">PLAN 03</p>
-          <h5>신흥 주거타운</h5>
-          <p>부평 일대 정비사업과 함께 성장하는 신흥 주거타운이 조성됩니다.</p>
+          <h5>경인고속도로 지하화(계획)</h5>
+          <p>도심 단절 해소와 상부 공원화로 생활환경 개선이 추진됩니다.</p>
         </div>
       </div>
       <p class="ov-note">※ 미래가치 항목은 공식 분양 홈페이지 입지환경 안내에 표기된 계획(예정) 사항으로, 관계기관의 계획 변경에 따라 달라질 수 있습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== COMMUNITY (B1F) ============================== -->
+<section class="section section--navy" id="community" aria-labelledby="cmTitle">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Special Community</p>
+      <h2 class="sec-title" id="cmTitle">B1F 스페셜 커뮤니티,<br><em>일상이 되는 여가</em></h2>
+      <p class="sec-desc">피트니스와 사우나, 골프연습장까지 한 층에 모았습니다. 전 세대 100% 지하주차장과 여유로운 주차 환경 위에, 집에서 시작되는 하루의 여유를 담았습니다.</p>
+      <div class="rule"></div>
+    </div>
+
+    <div class="cm-stats rv">
+      <div><b class="num">3,831<em>대</em></b><span>총 주차대수</span></div>
+      <div><b class="num">1.4<em>대</em></b><span>세대당 주차대수</span></div>
+      <div><b class="num">100<em>%</em></b><span>지하주차장</span></div>
+    </div>
+
+    <ul class="cm-grid rv">
+      <li><figure><img loading="lazy" decoding="async" src="images/com-fitness-520.jpg" srcset="images/com-fitness-520.jpg 520w, images/com-fitness.jpg 1100w" sizes="(max-width:760px) 46vw, 300px" alt="피트니스 연출 이미지"><figcaption><b>피트니스</b><span>매일 이어지는 운동 루틴</span></figcaption></figure></li>
+      <li><figure><img loading="lazy" decoding="async" src="images/com-sauna-520.jpg" srcset="images/com-sauna-520.jpg 520w, images/com-sauna.jpg 1100w" sizes="(max-width:760px) 46vw, 300px" alt="사우나 연출 이미지"><figcaption><b>사우나</b><span>하루의 피로를 씻어내는 시간</span></figcaption></figure></li>
+      <li><figure><img loading="lazy" decoding="async" src="images/com-gx-520.jpg" srcset="images/com-gx-520.jpg 520w, images/com-gx.jpg 1100w" sizes="(max-width:760px) 46vw, 300px" alt="GX룸 연출 이미지"><figcaption><b>GX룸</b><span>그룹 프로그램을 위한 공간</span></figcaption></figure></li>
+      <li><figure><img loading="lazy" decoding="async" src="images/com-golf-520.jpg" srcset="images/com-golf-520.jpg 520w, images/com-golf.jpg 1100w" sizes="(max-width:760px) 46vw, 300px" alt="골프연습장 연출 이미지"><figcaption><b>골프연습장</b><span>집에서 즐기는 스윙 연습</span></figcaption></figure></li>
+      <li><figure><img loading="lazy" decoding="async" src="images/com-screen-520.jpg" srcset="images/com-screen-520.jpg 520w, images/com-screen.jpg 1100w" sizes="(max-width:760px) 46vw, 300px" alt="스크린골프 연출 이미지"><figcaption><b>스크린골프</b><span>라운드 대신 즐기는 한 게임</span></figcaption></figure></li>
+      <li><figure><img loading="lazy" decoding="async" src="images/com-reading-520.jpg" srcset="images/com-reading-520.jpg 520w, images/com-reading.jpg 1100w" sizes="(max-width:760px) 46vw, 300px" alt="독서실 연출 이미지"><figcaption><b>독서실</b><span>집중이 필요한 날의 자리</span></figcaption></figure></li>
+      <li><figure><img loading="lazy" decoding="async" src="images/com-guest-520.jpg" srcset="images/com-guest-520.jpg 520w, images/com-guest.jpg 1100w" sizes="(max-width:760px) 46vw, 300px" alt="게스트하우스 연출 이미지"><figcaption><b>게스트하우스</b><span>지인을 위한 편안한 초대</span></figcaption></figure></li>
+      <li><figure><img loading="lazy" decoding="async" src="images/com-cafe-520.jpg" srcset="images/com-cafe-520.jpg 520w, images/com-cafe.jpg 1100w" sizes="(max-width:760px) 46vw, 300px" alt="카페라운지 연출 이미지"><figcaption><b>카페라운지</b><span>이웃과 나누는 한 잔의 여유</span></figcaption></figure></li>
+    </ul>
+
+    <div class="cm-note rv">
+      <p>※ 위 커뮤니티 이미지는 이해를 돕기 위한 연출 이미지로 실제 시설과 다를 수 있습니다.</p>
+      <p>※ 커뮤니티 시설의 위치·구성·운영은 사업 진행 및 입주자모집공고에 따라 변경될 수 있습니다. 정확한 사항은 견본주택에서 확인하시기 바랍니다.</p>
     </div>
   </div>
 </section>
@@ -1835,11 +2069,56 @@ p,li{line-height:1.8}
     </ul>
 
     <div class="mh-foot rv">
-      <p class="note">※ 2026년 11월 모델하우스 방문 촬영 · 실제 시공 상태와 다를 수 있습니다.<br>희망 평형의 잔여 세대와 계약 조건은 방문 전에 전화로 바로 확인하실 수 있습니다.</p>
+      <p class="note">※ 2026년 11월 모델하우스 방문 촬영 · 실제 시공 상태와 다를 수 있습니다.<br>사진을 누르면 크게 볼 수 있습니다. 희망 평형의 잔여 세대와 계약 조건은 방문 전에 전화로 바로 확인하실 수 있습니다.</p>
       <div class="mh-cta">
         <a class="btn btn--gold" href="https://naver.me/FuNuXZkk">모델하우스 방문예약</a>
         <a class="btn btn--line" href="tel:1533-9939">전화 상담 1533-9939</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ ============================== -->
+<section class="section section--ivory" id="faq" aria-labelledby="fqTitle">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="sec-title" id="fqTitle">자주 묻는 <em>질문</em></h2>
+      <p class="sec-desc">상담 전에 가장 많이 확인하시는 내용을 모았습니다.</p>
+      <div class="rule"></div>
+    </div>
+
+    <div class="faq rv">
+      <details>
+        <summary><span class="q">Q1</span><span class="qt">분양가와 계약 조건은 어떻게 되나요?</span></summary>
+        <div class="a">
+          공급금액은 타입·동·호·층에 따라 다릅니다. 납부 조건은 <b>계약금 5%</b>(계약 시 1차 1,000만 원 정액, 잔여분은 지정일 분납) 구조이며, 정확한 금액과 잔여 세대의 조건은 분양문의 <a href="tel:1533-9939">1533-9939</a> 또는 견본주택 상담으로 확인하실 수 있습니다.
+        </div>
+      </details>
+      <details>
+        <summary><span class="q">Q2</span><span class="qt">무상제공품목 6종은 무엇인가요?</span></summary>
+        <div class="a">
+          천장형 시스템에어컨, 3구 인덕션, 식기세척기, 현관 3연동 자동중문, 붙박이장(59㎡ 이상), 비데일체형 양변기 6종입니다. <b>약 1,200만 원 상당</b>의 구성이며, 타입·층에 따라 일부 상이할 수 있습니다. 제조사·모델명 등 세부 사항은 입주자모집공고를 참조하시기 바랍니다.
+        </div>
+      </details>
+      <details>
+        <summary><span class="q">Q3</span><span class="qt">잔여 세대와 동·호 지정은 어떻게 확인하나요?</span></summary>
+        <div class="a">
+          잔여 세대와 선착순 동·호 지정 가능 여부는 현장 상황에 따라 달라지므로 방문 상담으로 바로 확인하실 수 있습니다. 방문 전 <a href="tel:1533-9939">1533-9939</a>로 연락 주시면 잔여 세대와 상담 가능 시간을 먼저 확인해 드립니다.
+        </div>
+      </details>
+      <details>
+        <summary><span class="q">Q4</span><span class="qt">입주는 언제인가요?</span></summary>
+        <div class="a">
+          <b>2029년 12월</b> 입주 예정입니다. 인·허가 및 시공 과정에 따라 일정이 변경될 수 있으며, 정확한 일정은 입주자모집공고로 안내됩니다.
+        </div>
+      </details>
+      <details>
+        <summary><span class="q">Q5</span><span class="qt">방문예약은 어떻게 하나요?</span></summary>
+        <div class="a">
+          이 페이지의 <a href="https://naver.me/FuNuXZkk">방문예약 폼</a>에 성함·연락처·희망 방문일과 시간을 남겨주시면 접수 후 담당자가 확인하여 안내드립니다. 전화(<a href="tel:1533-9939">1533-9939</a>)로도 바로 예약하실 수 있습니다. 견본주택은 인천광역시 부평구 산곡동 43-2번지, 7호선 산곡역 6번 출구 인근이며 운영시간은 매일 10:00 ~ 18:00입니다.
+        </div>
+      </details>
     </div>
   </div>
 </section>
@@ -1878,9 +2157,14 @@ p,li{line-height:1.8}
           </li>
         </ul>
 
-        <a class="ct-card" href="images/card_yoon-daeyong.png" download="산곡역자이_윤대용팀장_명함.png">
-          담당자 디지털 명함 저장 <span aria-hidden="true">↓</span>
-        </a>
+        <div class="ct-cards">
+          <a class="ct-card ct-card--card" href="card.html">
+            모바일 웹명함 보기 <span aria-hidden="true">→</span>
+          </a>
+          <a class="ct-card" href="images/card_yoon-daeyong.png" download="산곡역자이_윤대용팀장_명함.png">
+            명함 이미지 저장 <span aria-hidden="true">↓</span>
+          </a>
+        </div>
       </div>
 
       <div class="book-card rv d1">
@@ -1972,6 +2256,21 @@ p,li{line-height:1.8}
   <a class="qb-cta" href="https://naver.me/FuNuXZkk" aria-label="방문예약 신청 - 네이버 폼으로 이동">
     <span><small data-qb-note>12월 1일 정당계약</small><b>방문예약</b></span>
   </a>
+</div>
+
+<!-- ============================== LIGHTBOX ============================== -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="모델하우스 사진 크게 보기">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="닫기">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="이전 사진">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="다음 사진">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <img id="lbImg" src="images/mh-model.jpg" alt="">
+  <p class="lb-cap" id="lbCap"></p>
 </div>
 
 <script>
@@ -2099,6 +2398,72 @@ p,li{line-height:1.8}
     if (liveNote) liveNote.textContent = heroText;
     if (barNote) barNote.textContent = barText;
   })();
+
+  /* ---------------- 갤러리 확대(라이트박스) ---------------- */
+  var lb = $("#lb"), lbImg = $("#lbImg"), lbCap = $("#lbCap");
+  if (lb && lbImg) {
+    var items = [];
+    var cur = 0;
+    function show(i) {
+      cur = (i + items.length) % items.length;
+      var it = items[cur];
+      lbImg.src = it.src;
+      lbImg.alt = it.alt;
+      while (lbCap.firstChild) lbCap.removeChild(lbCap.firstChild);
+      var sp = document.createElement("span");
+      sp.textContent = it.cap;
+      lbCap.appendChild(sp);
+      var sm = document.createElement("small");
+      sm.textContent = (cur + 1) + " / " + items.length;
+      lbCap.appendChild(sm);
+    }
+    function openLb(i) {
+      show(i);
+      lb.classList.add("open");
+      document.body.classList.add("lb-open");
+      $("#lbClose").focus();
+    }
+    function closeLb() {
+      lb.classList.remove("open");
+      document.body.classList.remove("lb-open");
+    }
+    $$(".mh-lead, .mh-grid figure").forEach(function (fig) {
+      var img = fig.querySelector("img");
+      if (!img) return;
+      var cap = fig.querySelector("figcaption");
+      items.push({
+        src: img.getAttribute("src"),
+        alt: img.alt || "",
+        cap: cap ? cap.textContent.replace(/\s+/g, " ").trim() : img.alt
+      });
+      var idx = items.length - 1;
+      fig.classList.add("mh-zoom");
+      fig.setAttribute("role", "button");
+      fig.setAttribute("tabindex", "0");
+      fig.setAttribute("aria-label", (img.alt || "사진") + " 크게 보기");
+      var ic = document.createElement("span");
+      ic.className = "zoom-ic";
+      ic.setAttribute("aria-hidden", "true");
+      ic.textContent = "+";
+      fig.appendChild(ic);
+      fig.addEventListener("click", function () { openLb(idx); });
+      fig.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLb(idx); }
+      });
+    });
+    if (items.length) {
+      $("#lbClose").addEventListener("click", closeLb);
+      $("#lbPrev").addEventListener("click", function () { show(cur - 1); });
+      $("#lbNext").addEventListener("click", function () { show(cur + 1); });
+      lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+      window.addEventListener("keydown", function (e) {
+        if (!lb.classList.contains("open")) return;
+        if (e.key === "Escape") closeLb();
+        else if (e.key === "ArrowLeft") show(cur - 1);
+        else if (e.key === "ArrowRight") show(cur + 1);
+      });
+    }
+  }
 
   /* ---------------- year ---------------- */
   var copy = $(".ft-copy span");
