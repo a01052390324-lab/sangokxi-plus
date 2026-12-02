@@ -1417,6 +1417,8 @@ body.lb-open .quick-bar,body.lb-open .site-header{opacity:0;pointer-events:none}
 }
 .sec-video > .wrap{position:relative;z-index:1}
 .sv-grid{display:grid;grid-template-columns:1fr 404px;gap:64px;align-items:center}
+.sv-head{grid-column:1 / -1;max-width:820px;margin:0 0 46px}
+.sv-copy{align-self:center}
 .sv-media{width:100%;max-width:404px;margin:0 auto}
 .sv-el{
   display:block;width:100%;height:auto;aspect-ratio:9/16;
@@ -1429,7 +1431,7 @@ body.lb-open .quick-bar,body.lb-open .site-header{opacity:0;pointer-events:none}
 .sv-actions .btn--gold{background:var(--gold);color:#22180A}
 .sv-actions .btn--ghost{border-color:rgba(198,162,104,.55);color:var(--gold-pale)}
 .sv-actions .btn--ghost:hover{background:rgba(198,162,104,.16);border-color:var(--gold);color:#fff}
-.sv-list{margin-top:30px;border-top:1px solid rgba(255,255,255,.14)}
+.sv-list{margin-top:0;border-top:1px solid rgba(255,255,255,.14)}
 .sv-list li{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.10)}
 .sv-list i{
   width:20px;height:20px;margin-top:3px;border-radius:50%;
@@ -1441,11 +1443,14 @@ body.lb-open .quick-bar,body.lb-open .site-header{opacity:0;pointer-events:none}
 .sv-note{margin-top:18px;font-size:12.4px;line-height:1.75;color:rgba(232,237,243,.5)}
 @media (max-width:1024px){
   .sv-grid{grid-template-columns:1fr 330px;gap:40px}
+  .sv-head{margin-bottom:38px}
 }
 @media (max-width:760px){
   .sec-video{padding:64px 0 68px}
-  .sv-grid{grid-template-columns:1fr;gap:30px}
-  .sv-media{order:-1;max-width:330px}
+  .sv-grid{grid-template-columns:1fr;gap:26px}
+  .sv-head{margin-bottom:26px;order:0}
+  .sv-media{order:1;max-width:330px}
+  .sv-copy{order:2}
   .sv-actions .btn{height:52px}
 }
 
@@ -2210,10 +2215,13 @@ body.lb-open .quick-bar,body.lb-open .site-header{opacity:0;pointer-events:none}
 <section class="sec-video" id="shorts-video" aria-labelledby="svTitle">
   <div class="wrap">
     <div class="sv-grid">
-      <div class="sv-copy rv">
+      <div class="sec-head sec-head--left sv-head rv">
         <p class="eyebrow">2-Minute Brief</p>
         <h2 class="sec-title" id="svTitle">2분 핵심 총정리<br><em>쇼츠 영상</em></h2>
         <p class="sec-desc">모델하우스 실사와 입지·평면·무상혜택을 2분에 담았습니다. 영상으로 먼저 확인하시고, 궁금한 점은 대표번호로 바로 문의하세요.</p>
+      </div>
+
+      <div class="sv-copy rv">
         <ul class="sv-list">
           <li><i>01</i><div><span class="t">실사 모델하우스</span><span class="d">전용 50·59·75·84㎡ 실제 세대 내부를 촬영했습니다.</span></div></li>
           <li><i>02</i><div><span class="t">입지와 교통</span><span class="d">7호선 산곡역 5·6번 출구 앞, 가산디지털단지역 29분(예상).</span></div></li>
