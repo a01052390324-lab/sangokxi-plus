@@ -557,3 +557,8 @@ h2{font-size:clamp(24px,4.6vw,42px);line-height:1.24;font-weight:800;letter-spac
 
 /* 합성 볼드(900)로 글자가 겹쳐 보이는 문제 방지 — Pretendard는 800까지 실재 */
 b,strong{font-weight:800}
+
+/* 히어로 요약 숫자와 뒤따르는 단위 사이 여백 (겹침 방지) */
+.hero__sub b{margin-right:.1em;letter-spacing:0}
+.hero__now b{margin-right:.06em}
+.hero__edge{font-weight:700}
