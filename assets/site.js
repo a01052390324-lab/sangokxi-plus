@@ -193,4 +193,18 @@
     }, { threshold: 0.12 }).observe(rsv);
   })();
 
+  /* ── 6. 모바일 약도: 산곡역이 보이는 위치에서 시작 ────────────────── */
+  (function () {
+    var m = document.querySelector(".mapscroll");
+    if (!m) return;
+    function center() {
+      if (window.innerWidth >= 900) { m.scrollLeft = 0; return; }
+      var max = m.scrollWidth - m.clientWidth;
+      m.scrollLeft = max > 0 ? Math.round(max * 0.52) : 0;
+    }
+    center();
+    window.addEventListener("load", center);
+    window.addEventListener("resize", center);
+  })();
+
 })();
