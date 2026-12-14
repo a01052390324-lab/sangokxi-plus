@@ -154,7 +154,8 @@
     document.addEventListener("click", function (e) {
       var film = e.target.closest(".film");
       if (film) {
-        var title = film.querySelector("p") ? film.querySelector("p").textContent : "";
+        var pt = film.querySelector("p");
+        var title = pt ? (pt.firstChild ? pt.firstChild.textContent : pt.textContent).trim() : "";
         var yt = film.getAttribute("data-yt");
         var mp4 = film.getAttribute("data-mp4");
         if (yt) {
