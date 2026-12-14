@@ -525,9 +525,9 @@ h2{font-size:clamp(24px,4.6vw,42px);line-height:1.24;font-weight:800;letter-spac
 
 /* --- 노선도(데스크톱): 역 이름은 선 위, 소요시간은 같은 칸 선 아래로 고정 --- */
 @media (min-width:900px){
-  .rl__st .rl__nm{bottom:calc(50% + 30px);top:auto;text-align:center;left:-10px;right:-10px}
-  .rl__st .rl__min{top:calc(50% + 26px);bottom:auto;margin:0;font-size:20px}
-  .rl__st .rl__min b{font-size:30px}
+  .rl__st:nth-child(n) .rl__nm{bottom:calc(50% + 30px);top:auto;text-align:center;left:-10px;right:-10px}
+  .rl__st:nth-child(n) .rl__min{top:calc(50% + 26px);bottom:auto;margin:0;font-size:20px}
+  .rl__st:nth-child(n) .rl__min b{font-size:30px}
   .rl__st.is-start .rl__nm{top:calc(50% + 26px);bottom:auto;left:0;right:auto;text-align:left}
   .rl__st.is-start .rl__min{display:none}
 }
